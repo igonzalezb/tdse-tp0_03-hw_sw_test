@@ -1,0 +1,13 @@
+Archivo en Assembly que inicializa el hardware.
+
+- Configura el Stack Pointer (SP) inicial.
+
+-  Define el Program Counter (PC) para apuntar a Reset_Handler.
+
+-  Establece las direcciones de las rutinas de servicio de interrupciones (ISR).
+
+-  Inicializa el sistema de reloj.
+
+-  Salta a la función main() de C.
+
+* Reset_Handler: Inicialización Tras el Reset
